@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#333"/></marker></defs>
+<rect width="720" height="1080" fill="white"/>
+<text x="360" y="38" font-size="26" font-weight="bold" text-anchor="middle" fill="#111">Synchronous FIFO  (DEPTH 16, WIDTH 8)</text>
+<rect x="25" y="60" width="260" height="145" rx="10" fill="#e8f1fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="155.0" y="88" font-size="19" font-weight="bold" text-anchor="middle" fill="#1f5fa8">WRITE SIDE</text>
+<text x="155.0" y="114" font-size="16" text-anchor="middle" fill="#222">in: write_enable, write_data[7:0]</text>
+<text x="155.0" y="137" font-size="16" text-anchor="middle" fill="#222">out: full</text>
+<text x="155.0" y="160" font-size="16" text-anchor="middle" fill="#222">write_accepted =</text><text x="155.0" y="183" font-size="16" text-anchor="middle" fill="#222">write_enable AND NOT full</text>
+<rect x="435" y="60" width="260" height="145" rx="10" fill="#fdf0e6" stroke="#b5530f" stroke-width="2"/>
+<text x="565.0" y="88" font-size="19" font-weight="bold" text-anchor="middle" fill="#b5530f">READ SIDE</text>
+<text x="565.0" y="114" font-size="16" text-anchor="middle" fill="#222">in: read_enable</text>
+<text x="565.0" y="137" font-size="16" text-anchor="middle" fill="#222">out: read_data[7:0], empty</text>
+<text x="565.0" y="160" font-size="16" text-anchor="middle" fill="#222">read_accepted =</text><text x="565.0" y="183" font-size="16" text-anchor="middle" fill="#222">read_enable AND NOT empty</text>
+<text x="360" y="222" font-size="18" font-weight="bold" text-anchor="middle">memory: 16 cells x 8 bit</text>
+<rect x="280" y="232" width="160" height="34" fill="#f7f7f7" stroke="#666"/>
+<text x="296" y="255" font-size="14" fill="#777">0</text>
+<rect x="280" y="266" width="160" height="34" fill="#f7f7f7" stroke="#666"/>
+<text x="296" y="289" font-size="14" fill="#777">1</text>
+<rect x="280" y="300" width="160" height="34" fill="#f7f7f7" stroke="#666"/>
+<text x="296" y="323" font-size="14" fill="#777">2</text>
+<rect x="280" y="334" width="160" height="34" fill="#d9ead3" stroke="#666"/>
+<text x="296" y="357" font-size="14" fill="#777">3</text>
+<text x="370" y="357" font-size="17" text-anchor="middle" font-family="Menlo, monospace">3A</text>
+<rect x="280" y="368" width="160" height="34" fill="#d9ead3" stroke="#666"/>
+<text x="296" y="391" font-size="14" fill="#777">4</text>
+<text x="370" y="391" font-size="17" text-anchor="middle" font-family="Menlo, monospace">C1</text>
+<rect x="280" y="402" width="160" height="34" fill="#d9ead3" stroke="#666"/>
+<text x="296" y="425" font-size="14" fill="#777">5</text>
+<text x="370" y="425" font-size="17" text-anchor="middle" font-family="Menlo, monospace">07</text>
+<rect x="280" y="436" width="160" height="34" fill="#d9ead3" stroke="#666"/>
+<text x="296" y="459" font-size="14" fill="#777">6</text>
+<text x="370" y="459" font-size="17" text-anchor="middle" font-family="Menlo, monospace">5F</text>
+<rect x="280" y="470" width="160" height="34" fill="#d9ead3" stroke="#666"/>
+<text x="296" y="493" font-size="14" fill="#777">7</text>
+<text x="370" y="493" font-size="17" text-anchor="middle" font-family="Menlo, monospace">E2</text>
+<rect x="280" y="504" width="160" height="34" fill="#d9ead3" stroke="#666"/>
+<text x="296" y="527" font-size="14" fill="#777">8</text>
+<text x="370" y="527" font-size="17" text-anchor="middle" font-family="Menlo, monospace">90</text>
+<rect x="280" y="538" width="160" height="34" fill="#f7f7f7" stroke="#666"/>
+<text x="296" y="561" font-size="14" fill="#777">9</text>
+<rect x="280" y="572" width="160" height="34" fill="#f7f7f7" stroke="#666"/>
+<text x="296" y="595" font-size="14" fill="#777">10</text>
+<rect x="280" y="606" width="160" height="34" fill="#f7f7f7" stroke="#666"/>
+<text x="296" y="629" font-size="14" fill="#777">11</text>
+<rect x="280" y="640" width="160" height="34" fill="#f7f7f7" stroke="#666"/>
+<text x="296" y="663" font-size="14" fill="#777">12</text>
+<rect x="280" y="674" width="160" height="34" fill="#f7f7f7" stroke="#666"/>
+<text x="296" y="697" font-size="14" fill="#777">13</text>
+<rect x="280" y="708" width="160" height="34" fill="#f7f7f7" stroke="#666"/>
+<text x="296" y="731" font-size="14" fill="#777">14</text>
+<rect x="280" y="742" width="160" height="34" fill="#f7f7f7" stroke="#666"/>
+<text x="296" y="765" font-size="14" fill="#777">15</text>
+<rect x="25" y="505" width="230" height="100" rx="10" fill="#e8f1fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="140.0" y="533" font-size="19" font-weight="bold" text-anchor="middle" fill="#1f5fa8">write_pointer (5 bit)</text>
+<text x="140.0" y="559" font-size="16" text-anchor="middle" fill="#222">0 1001</text>
+<text x="140.0" y="582" font-size="16" text-anchor="middle" fill="#222">lap bit | cell 9</text>
+<line x1="255" y1="555" x2="278" y2="555" stroke="#1f5fa8" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="465" y="301" width="230" height="100" rx="10" fill="#fdf0e6" stroke="#b5530f" stroke-width="2"/>
+<text x="580.0" y="329" font-size="19" font-weight="bold" text-anchor="middle" fill="#b5530f">read_pointer (5 bit)</text>
+<text x="580.0" y="355" font-size="16" text-anchor="middle" fill="#222">0 0011</text>
+<text x="580.0" y="378" font-size="16" text-anchor="middle" fill="#222">lap bit | cell 3</text>
+<line x1="465" y1="351" x2="442" y2="351" stroke="#b5530f" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="60" y1="205" x2="60" y2="503" stroke="#1f5fa8" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="665" y1="205" x2="665" y2="299" stroke="#b5530f" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="465" y="560" width="230" height="90" rx="10" fill="#fdf0e6" stroke="#b5530f" stroke-width="2"/>
+<text x="580.0" y="588" font-size="19" font-weight="bold" text-anchor="middle" fill="#b5530f">read_data</text>
+<text x="580.0" y="614" font-size="16" text-anchor="middle" fill="#222">register, valid 1 clock</text>
+<text x="580.0" y="637" font-size="16" text-anchor="middle" fill="#222">after an accepted read</text>
+<line x1="665" y1="401" x2="665" y2="558" stroke="#b5530f" stroke-width="2" marker-end="url(#ar)"/>
+<text x="360" y="802" font-size="16" text-anchor="middle" fill="#333">green = data waiting, oldest at cell 3</text>
+<rect x="25" y="820" width="670" height="235" rx="10" fill="#f3f3f3" stroke="#444" stroke-width="2"/>
+<text x="360" y="850" font-size="19" font-weight="bold" text-anchor="middle">FLAGS (logic only, no memory)</text>
+<text x="50" y="888" font-size="18" fill="#111">empty = all 5 bits equal</text>
+<text x="50" y="924" font-size="18" fill="#111">full = lap bits differ AND cell bits equal</text>
+<text x="50" y="960" font-family="Menlo, monospace" font-size="16" fill="#2b6e2b">now:   write 0 1001  read 0 0011  6 items</text>
+<text x="50" y="996" font-family="Menlo, monospace" font-size="16" fill="#1f5fa8">empty: write 0 0101  read 0 0101  same lap, same cell</text>
+<text x="50" y="1032" font-family="Menlo, monospace" font-size="16" fill="#b5530f">full:  write 1 0101  read 0 0101  writer 1 lap ahead</text>
+<text x="72" y="245" font-size="15" fill="#1f5fa8">on clock, if write_accepted:</text>
+<text x="72" y="267" font-size="15" fill="#1f5fa8">memory[write_cell] =</text>
+<text x="72" y="289" font-size="15" fill="#1f5fa8">write_data</text>
+<text x="72" y="311" font-size="15" fill="#1f5fa8">write_pointer + 1</text>
+<text x="652" y="430" text-anchor="end" font-size="15" fill="#b5530f">on clock, if read_accepted:</text>
+<text x="652" y="452" text-anchor="end" font-size="15" fill="#b5530f">read_data =</text>
+<text x="652" y="474" text-anchor="end" font-size="15" fill="#b5530f">memory[read_cell]</text>
+<text x="652" y="496" text-anchor="end" font-size="15" fill="#b5530f">read_pointer + 1</text>
+</svg>
