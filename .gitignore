@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+sim_build/
+*.result.xml
+results.xml
+*.vcd
+*.fst
+.DS_Store
