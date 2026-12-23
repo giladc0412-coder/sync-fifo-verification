@@ -56,4 +56,3 @@ python3 bug_hunt.py
 
 - FIFO with two different clocks
 - SystemVerilog assertions
-- UVM testbench
